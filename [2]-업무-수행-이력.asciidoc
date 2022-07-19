@@ -10,4 +10,4 @@
 
 4. github 저장소 생성 / 위키 / 이슈 트래커 사용
 
-5. source tree 설치 가이드 전달
+5. source tree 설치
